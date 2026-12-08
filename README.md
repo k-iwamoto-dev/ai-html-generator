@@ -49,6 +49,6 @@ pip install -r requirements.txt
 python make_dummy.py
 
 # 4. Webアプリの起動
-streamlit run app.py
+python -m streamlit run app.py
 ```
 ※起動後、画面左サイドバーに **Gemini API Key** を入力し、`dummy_design_comp.png` をアップロードして動作をお試しいただけます。
