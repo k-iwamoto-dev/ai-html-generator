@@ -1,0 +1,178 @@
+/* 共通モジュール用 サンプルスタイルシート (style.css) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+  
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  color: #1e293b;
+  background-color: #f4f6f9;
+  padding: 24px 16px;
+  line-height: 1.6;
+}
+  
+  /* コンテナ幅の調整 */
+  body > * {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ffffff;
+  border-left: 1px solid #e0e4e8;
+  border-right: 1px solid #e0e4e8;
+}
+  
+  /* MOD-01：メイン見出し（ヒーローセクション） */
+.c-section {
+  background-color: #0f4c81;
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+  border-top: 1px solid #e0e4e8;
+}
+  
+.c-heading-lv2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 0.04em;
+}
+  
+.c-heading-lead {
+  font-size: 14px;
+  color: #e0ecf8;
+}
+  
+  /* MOD-02：2カラム特徴カード */
+.c-grid-col2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 28px 24px;
+}
+  
+.c-card {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 10px 0px;
+  text-align: center;
+}
+  
+.c-card__img {
+  background-color: #dce8f5;
+  height: 110px;
+  margin: 0 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+  
+.c-card__img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  font-size: 12px;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+  
+.c-card__title {
+  font-size: 17px;
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+  
+.c-card__text {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.5;
+}
+  
+  /* MOD-03：料金シミュレーション・プラン表 */
+.c-price-box {
+  margin: 0 24px 28px 24px;
+  background-color: #fffbeb;
+  border: 2px solid #f59e0b;
+  overflow: hidden;
+  text-align: center;
+}
+  
+.c-price-box__label {
+  background-color: #f59e0b;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 15px;
+  padding: 8px 16px;
+}
+  
+.c-price-box__amount {
+  font-size: 20px;
+  font-weight: bold;
+  color: #b45309;
+  padding: 20px 16px 8px 16px;
+}
+  
+.c-price-box__amount .is-num {
+  font-size: 32px;
+}
+  
+.c-price-box__note {
+  font-size: 12px;
+  color: #78350f;
+  padding: 0 16px 16px 16px;
+}
+  
+  /* MOD-04：CTAボタン */
+.c-btn-wrap {
+  text-align: center;
+  padding: 0 24px 32px 24px;
+}
+  
+.c-btn-primary {
+  display: inline-block;
+  background-color: #e11d48;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 16px 48px;
+  border-radius: 8px;
+  transition: opacity 0.2s;
+}
+  
+.c-btn-primary:hover {
+  opacity: 0.9;
+}
+  
+ /* MOD-05：注釈リスト */
+.c-note-box {
+  background-color: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e0e4e8;
+  padding: 20px 24px;
+  border-radius: 0 0 8px 8px;
+}
+
+.c-note-box__title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.c-note-list {
+  list-style: none;
+  font-size: 12px;
+  color: #475569;
+}
+
+.c-note-list li {
+  margin-bottom: 6px;
+}
+
+.c-note-list li:last-child {
+  margin-bottom: 0;
+}
