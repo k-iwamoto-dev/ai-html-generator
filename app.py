@@ -47,7 +47,7 @@ def verify_html_compliance(html_code, allowed_class_set):
 
 def call_gemini_with_retry(client, contents, config, max_retries=8):
     """503混雑エラー時に自動で待機リトライ＆別モデルへフォールバックする関数"""
-    candidate_models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.0-flash-lite"]
+    candidate_models = ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
     last_error = None
     for model_name in candidate_models:
         for attempt in range(max_retries):
